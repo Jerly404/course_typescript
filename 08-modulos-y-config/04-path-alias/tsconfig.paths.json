@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@models/*": ["src/models/*"],
+      "@seriveces/*": ["src/services/*"],
+      "@utils/*": ["src/utils/*"]
+    }
+  }
+}
+
+// @serivices/* es SOLO un alias no una carpeta real.
